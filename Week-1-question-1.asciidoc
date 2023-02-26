@@ -1,0 +1,3 @@
+Welcome to the Janarthanan---Moulieshwaran wiki!
+
+Print a pointer address and value in any pointer
